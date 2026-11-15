@@ -352,9 +352,11 @@ publications:
   downloads:
   - href: https://doi.org/10.5220/0006267501760185
     desc: DOI
-  - href: https://www.researchgate.net/profile/Daniel_Limberger/publication/313377340/inline/jsViewer/589dbd3845851598bab4014b
+  - href: https://doi.org/10.5281/zenodo.24221798
     desc: Paper
-  - href: https://www.researchgate.net/profile/Daniel_Limberger/publication/331407406/inline/jsViewer/5c77deb8299bf1268d2c7c7b
+  - href: https://github.com/dl-archive/article.2017-ivapp-aggregation-swmaps
+    desc: Sources
+  - href: https://zenodo.org/records/24221799/files/limberger2017-aggregation-slides.pdf
     desc: Slides
 
 
