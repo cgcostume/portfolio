@@ -7,6 +7,7 @@ scholar: 58R1TH4AAAAJ
 publications:
 
 - key: 2009-bt-pencil-synthesis
+  bibtex: limberger2009-pencil-synthesis
   selected: true
   title: Computergenerierte Bleistiftzeichnungen von 3D-Stadtmodellen
   date: '2009-11-01'
@@ -26,11 +27,14 @@ publications:
   thumbnail: 2009-bt-pencil-synthesis.webp
   flickr: '72157690157643673'
   downloads:
-  - href: https://github.com/cgcostume/portfolio/releases/download/theses/2009-mueller-bachelors-thesis.pdf
+  - href: https://doi.org/10.5281/zenodo.24860120
     desc: Bachelor's Thesis [de]
+  - href: https://github.com/dl-archive/thesis.2009-bt-pencil-synthesis
+    desc: Sources
 
 
 - key: 2012-mt-sky-rendering
+  bibtex: limberger2012-sky-rendering
   selected: true
   title: Photorealistisches Rendering atmosphärischer Effekte in geovirtuellen 3D-Umgebungen in Echtzeit
   date: '2012-09-06'
@@ -55,8 +59,10 @@ publications:
   thumbnail: 2012-mt-sky-rendering.webp
   flickr: '72157650186586300'
   downloads:
-  - href: https://github.com/cgcostume/portfolio/releases/download/theses/2012-mueller-masters-thesis.pdf
+  - href: https://doi.org/10.5281/zenodo.24860124
     desc: Master's Thesis [de]
+  - href: https://github.com/dl-archive/thesis.2012-mt-sky-rendering
+    desc: Sources
   - href: https://hpi.de/doellner/publications/Document/import_cgs/Daniel_Limberger_Poster.pdf/0a97da2ebbc45e05526cddc3939235b0.html?cHash=de90ef51b450714b6ab5b86ea70f755b
     desc: Poster
   - href: https://github.com/hpicgs/osghimmel
@@ -1269,4 +1275,6 @@ publications:
     desc: DOI
   - href: https://publishup.uni-potsdam.de/files/63201/limberger_diss.pdf
     desc: Doctoral Thesis
+  - href: https://github.com/dl-archive/thesis.2024-dt-embedded-treemaps
+    desc: Sources
 
