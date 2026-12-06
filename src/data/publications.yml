@@ -251,6 +251,8 @@ publications:
   downloads:
   - href: https://doi.org/10.1201/b21261-15
     desc: DOI
+  - href: https://doi.org/10.5281/zenodo.24905299
+    desc: Paper
   - href: https://github.com/dl-archive/chapter.2016-gpupro-multi-frame-sampling
     desc: Sources
 
