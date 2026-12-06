@@ -296,7 +296,11 @@ publications:
   downloads:
   - href: https://doi.org/10.1145/2945078.2945157
     desc: DOI
-  - href: https://www.researchgate.net/profile/Daniel_Limberger/publication/305082223/inline/jsViewer/5c7feab2458515831f8afeb8
+  - href: https://doi.org/10.5281/zenodo.24902511
+    desc: Paper
+  - href: https://github.com/dl-archive/poster.2016-siggraph-multi-frame-sampling
+    desc: Sources
+  - href: https://zenodo.org/records/24902512/files/limberger2016-multi-frame-poster-poster.pdf
     desc: Poster
   - href: https://github.com/cgcostume/multiframesampling
     desc: Source Code
